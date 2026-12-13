@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { SessionWrapper } from "@/components/SessionWrapper";
 import { AuthNav } from "@/components/AuthNav";
 import { ChatWidget } from "@/components/ChatWidget";
+import { PostHogInit } from "@/components/PostHogInit";
 import "./globals.css";
 
 export const metadata: Metadata = {
@@ -85,6 +86,7 @@ export default function RootLayout({
 
           <ChatWidget />
         </SessionWrapper>
+        <PostHogInit />
       </body>
     </html>
   );
